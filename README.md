@@ -16,3 +16,10 @@ Demonstration of a part-specific framing guide, a full-part photo, a simple issu
 - Browser or operating-system camera and motion permissions may appear despite there being no separate start buttons. The torch is requested automatically only when supported.
 - The demo processes one part at a time and keeps results in browser memory. It does not submit or permanently store inspection records. Its Yes branch does not capture a photo. An unable-to-check path must be designed for the native app.
 - The level simulator is for demonstration only. The gate image is a generic example, not a picture of the selected part. Test device camera, level and torch behavior on the target iPhone.
+
+## Boot area inspection
+
+A separate guided mockup covers spare availability, tread-depth evidence, the 15-second torch sweep, complete rubber seal removal, issue proof photos, and refitting the spare.
+
+- [Run the boot inspection mockup](https://kartikeyasharma-c24work.github.io/vehicle-inspection-prototypes/boot-inspection/)
+- [Source and instructions](boot-inspection/README.md)
