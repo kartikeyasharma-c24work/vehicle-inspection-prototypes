@@ -1,24 +1,18 @@
 # Door inspection prototype
 
-A mobile-friendly prototype for capturing a door photo, marking and labelling visible issues, and capturing a close-up for every marked issue. It is a concept for a team review, not production inspection software.
+A mobile-friendly demonstration for taking a full door photo, selecting visible issue labels, and capturing a close-up for each issue. No annotation or pinch gestures are used.
 
 ## How to use
 
-1. Serve the repository root over HTTPS and open it on a phone.
-2. Select No, start the rear camera, and enable the phone level.
-3. Frame the door and take the photo when the level is green. The separate simulated level control can be used to demonstrate the flow if motion sensors are unavailable.
-4. Add a circle, drag to position it, pinch to resize it, and choose an issue label.
-5. Take a separate close-up of each labelled issue, then select Save and move next.
-6. Download the door and close-up images before leaving the page.
+1. Choose No if a visible issue is present. The rear camera and level initialize as the camera screen opens.
+2. Hold the phone upright and face the door directly. Frame the whole door; take the photo when the level is green.
+3. Tap Add issue, choose Scratch, Dent, Rust, Paint damage, Crack, or Other visible issue, and take its close-up photo.
+4. Repeat for each issue, then select Save and move next. Download the full door image, issue close-ups and issue-label file before leaving.
 
 ## Prototype limitations
 
-- Camera and motion access require browser permissions and a secure HTTPS origin on a phone.
-- The level estimates phone tilt relative to gravity using device motion; thresholds are experimental, and level does not establish that the phone is parallel to the door.
-- Images and annotations exist only in browser memory. The save screen provides individual image downloads; it does not save records to a server or export annotation positions.
-- Device camera selection, motion sensing, touch gestures and downloading require validation on the target iPhone and browsers.
-- `door.png` is a generated sample image for the initial screen. No company data or actual inspection photographs are included.
-
-## Local development
-
-Run any static HTTP server from this folder. `localhost` may support camera permissions for development; access from an iPhone needs an HTTPS site or another secure context supported by the phone.
+- This browser demonstration may require browser or operating-system camera and motion permissions. A native CJ app can handle permissions through its existing setup.
+- Phone level measures tilt relative to gravity; it does not prove that the camera is parallel to the door. Thresholds and camera behavior require validation on the target iPhone.
+- The torch is requested automatically when the browser and device expose torch control. Availability is not guaranteed.
+- The prototype handles one door and keeps results in browser memory. It does not submit or permanently store inspection records. The Yes branch records no visible issue but does not capture a door photo.
+- The separate simulated-level control is for demonstrations only and is not a real sensor reading. The sample door image is generated and contains no company inspection data.
